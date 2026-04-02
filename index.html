@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini 101 Okey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="table">
+            <div class="discard-pile" id="discard-pile">
+                <span>Ortadaki Taşlar</span>
+            </div>
+            
+            <div class="player-rack" id="player-rack">
+                </div>
+        </div>
+        
+        <div class="controls">
+            <button onclick="drawTile()">Taş Çek</button>
+            <button onclick="sortTiles()">Sırala</button>
+            <p id="info">Sıra sizde! Bir taş çekin veya dizin.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
